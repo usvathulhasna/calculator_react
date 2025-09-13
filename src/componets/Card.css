@@ -1,0 +1,44 @@
+.Card {
+  width: 350px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #fce4ec, #f8bbd0); /* light pink gradient */
+  box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.Card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0px 12px 28px rgba(0, 0, 0, 0.2);
+}
+
+/* Inner container */
+.container {
+  padding: 10px;
+}
+
+/* Fullname style */
+.Fname {
+  font-size: 22px;
+  font-weight: bold;
+  color: #880e4f;
+  margin-bottom: 10px;
+}
+
+/* Year style */
+.year {
+  font-size: 18px;
+  color: #4a148c;
+  margin-bottom: 8px;
+}
+
+/* Course style */
+.course {
+  font-size: 16px;
+  color: #311b92;
+}
+
+
